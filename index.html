@@ -24,7 +24,7 @@ const COLORS = ["#ffe08a", "#ff8fc4", "#9fe3ff", "#b9ffb0", "#d9b8ff"];
 const cv = document.getElementById("c"), ctx = cv.getContext("2d");
 let W, H, words = [], sparks = [], began, nextBurst = 0;
 let phase, ufo, blocks = [], nextBlock = 0;
-const MAX_HP = 20;
+const MAX_HP = 10;
 const pick = () => COLORS[Math.random() * COLORS.length | 0];
 
 // Turn a line of text into one firework per letter
